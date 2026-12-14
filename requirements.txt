@@ -2,4 +2,4 @@ Flask
 gunicorn
 python-dotenv
 google-genai
-flask_limiter
+flask-limiter
