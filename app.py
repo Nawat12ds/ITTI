@@ -1034,7 +1034,7 @@ window.MathJax = {
 
         <div class="system-card">
             <span class="online-dot"></span> SYSTEM OPERATIONAL
-            <div style="margin-top:8px">NEURA INTERFACE · v1.0</div>
+            <div style="margin-top:8px">Develop By Nawat Bunnag</div>
         </div>
     </aside>
 
