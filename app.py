@@ -395,7 +395,7 @@ PAGE = r"""
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>NEURA — AI Learning System</title>
+<title>ห้อง AI — ให้เราเป็นผู้ช่วยที่ดีของคุณ</title>
 
 <style>
 @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@300;400;500;600;700&display=swap');
@@ -1023,7 +1023,7 @@ window.MathJax = {
         <div class="brand">
             <div class="brand-icon">⌘</div>
             <div>
-                <div class="brand-name">NEURA</div>
+                <div class="brand-name">ห้องเรียนAI</div>
                 <div class="brand-sub">AI LEARNING SYSTEM</div>
             </div>
         </div>
@@ -1041,9 +1041,9 @@ window.MathJax = {
     <main class="main">
         <header class="topbar">
             <div>
-                <div class="eyebrow">PERSONALIZED INTELLIGENCE</div>
-                <h1>ห้องเรียนแห่งอนาคต<span style="color:var(--cyan)">.</span></h1>
-                <div class="subtitle">เรียนรู้ได้ทุกเรื่อง ในแบบที่เป็นคุณ</div>
+                <div class="eyebrow">Develop By Nawat Bunnag</div>
+                <h1>ห้องเรียนแห่ง AI<span style="color:var(--cyan)">.</span></h1>
+                <div class="subtitle">พร้อมสนุกกับตัวละครในฝัน</div>
             </div>
             <div class="status-pill">✦ GEMINI AI</div>
         </header>
@@ -1054,7 +1054,7 @@ window.MathJax = {
                 <section class="panel">
                     <div class="panel-heading">
                         <div>
-                            <div class="panel-title"><span class="section-icon">◈</span>กำหนดตัวตนผู้สอน</div>
+                            <div class="panel-title"><span class="section-icon">◈</span>กำหนดลักษณะของตัวละคร</div>
                             <div class="panel-desc">ปรับบุคลิกและรูปแบบการอธิบายให้ตรงกับสไตล์ของคุณ</div>
                         </div>
                     </div>
@@ -1087,8 +1087,7 @@ window.MathJax = {
                         <div class="chat-heading-left">
                             <div class="ai-avatar">✳</div>
                             <div>
-                                <div class="panel-title">NEURA / AI Tutor</div>
-                                <div class="chat-label">● CONTEXT-AWARE LEARNING</div>
+                                <div class="panel-title">Chat</div>
                             </div>
                         </div>
                         <div class="heading-actions">
@@ -1102,7 +1101,7 @@ window.MathJax = {
                         <div class="message-row">
                             <div class="ai-avatar">✳</div>
                             <div class="message">
-                                <div style="color:var(--cyan);font-size:11px;margin-bottom:7px">NEURA · AI TUTOR</div>
+                                <div style="color:var(--cyan);font-size:11px;margin-bottom:7px">ห้องเรียนแห่ง AI</div>
                                 สวัสดีครับ! พร้อมเริ่มการเรียนรู้หรือยัง?
 
                                 วันนี้อยากเรียนเรื่องอะไร ไม่ว่าจะเป็นคณิตศาสตร์ วิทยาศาสตร์ ภาษา หรือการเขียนโปรแกรม ผมจะช่วยอธิบายทีละขั้นตอน พร้อมตัวอย่างที่เข้าใจง่ายครับ
